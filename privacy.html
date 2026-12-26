@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung (Privacy Policy) — RambleyOS</title>
+  <style>
+:root {
+  --bg: #0b0e17;
+  --card: #131826;
+  --border: rgba(255, 255, 255, 0.09);
+  --text: #e8ecf8;
+  --muted: #98a2bc;
+  --accent: #7c5cff;
+  --accent2: #22d3a5;
+  --grad: linear-gradient(135deg, #7c5cff 0%, #22d3a5 100%);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(124, 92, 255, 0.18), transparent 60%),
+    radial-gradient(800px 500px at -10% 110%, rgba(34, 211, 165, 0.12), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 14px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+.brand-badge {
+  width: 42px; height: 42px; border-radius: 12px; background: var(--grad);
+  display: grid; place-items: center; font-size: 22px; font-weight: 800; color: #0b0e17;
+}
+.brand h1 { margin: 0; font-size: 20px; }
+.brand span { font-size: 12.5px; color: var(--muted); display: block; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+a.nav-btn, button.lang-btn {
+  text-decoration: none; color: var(--text); background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border); border-radius: 10px; padding: 7px 13px;
+  font-size: 13.5px; font-weight: 600; cursor: pointer; transition: 0.15s;
+}
+a.nav-btn:hover, button.lang-btn:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); }
+a.nav-btn.primary { background: var(--grad); color: #0b0e17; border-color: transparent; }
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+  padding: 26px 28px; margin-bottom: 20px; box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+h2 { margin-top: 0; font-size: 24px; background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+h3 { margin: 22px 0 8px; font-size: 16.5px; color: #fff; }
+p, li { color: #d4daf0; }
+.muted { color: var(--muted); font-size: 13.5px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 16px; }
+.feat { background: rgba(255,255,255,0.035); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.feat strong { display: block; margin-bottom: 6px; color: #fff; }
+footer { text-align: center; margin-top: 36px; color: var(--muted); font-size: 13px; }
+footer a { color: var(--accent2); text-decoration: none; }
+.hidden { display: none; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <div class="brand-badge">🦝</div>
+        <div><h1>RambleyOS</h1><span>Privacy Policy / Datenschutzerklärung</span></div>
+      </a>
+      <nav>
+        <a class="nav-btn" href="index.html">Startseite</a>
+        <a class="nav-btn" href="terms.html">Nutzungsbedingungen / ToS</a>
+        <button class="lang-btn" onclick="setLang(localStorage.getItem('rambleyos_lang')==='en'?'de':'en')">DE / EN</button>
+      </nav>
+    </header>
+
+    <article class="card" data-lang="de">
+      <h2>Datenschutzerklärung (Privacy Policy)</h2>
+      <p class="muted">Stand: 26. Dezember 2026 · Gültig für die Discord-Anwendung „RambleyOS“ (App-ID: 1586157665199980646)</p>
+
+      <h3>1. Grundsatz der Datensparsamkeit</h3>
+      <p>Der Schutz deiner Privatsphäre hat für <strong>RambleyOS</strong> höchste Priorität. Der Bot erhebt und speichert ausschließlich solche Daten, die für die aktiv genutzten Funktionen auf einem Discord-Server technisch erforderlich sind.</p>
+
+      <h3>2. Welche Daten gespeichert werden</h3>
+      <ul>
+        <li><strong>Server-Konfiguration:</strong> Discord-Server-IDs (Guild IDs), Kanal-IDs, Rollen-IDs, Spracheinstellung (DE/EN) sowie konfigurierte Module (Tickets, Welcome, AutoRole, Umfragen, Giveaways, Setdown-Zustände).</li>
+        <li><strong>Leveling &amp; Aktivität (sofern aktiviert):</strong> Nutzer-ID, Server-ID, XP-Punkte und Level. Es werden keine privaten Nachrichten oder Chat-Inhalte dauerhaft für das Leveling gespeichert.</li>
+        <li><strong>Server-Backups (nur auf ausdrücklichen Admin-Befehl):</strong> Strukturdaten von Rollen, Kanälen und Berechtigungen des jeweiligen Servers.</li>
+        <li><strong>Sicherheits- &amp; Moderationsfunktionen:</strong> Temporäre Verarbeitung von Nachrichten zur Spam-/Honeypot-Erkennung sowie technische Fehler- und Audit-Logs.</li>
+        <li><strong>Freiwilliges Feedback:</strong> Inhalte, die Nutzer aktiv über <code>/feedback</code> oder <code>/bewertung</code> absenden (inkl. Nutzer-ID zur Rückmeldung).</li>
+      </ul>
+
+      <h3>3. Keine Weitergabe an Dritte</h3>
+      <p>Es findet kein Verkauf, keine Profilbildung zu Werbezwecken und keine Weitergabe gespeicherter Daten an Dritte statt. Alle Daten verbleiben auf dem geschützten Server der Anwendung.</p>
+
+      <h3>4. Speicherdauer &amp; Recht auf Löschung</h3>
+      <p>Daten werden nur so lange gespeichert, wie die jeweilige Funktion genutzt wird oder der Bot sich auf dem Server befindet. Du kannst jederzeit Auskunft über deine gespeicherten Daten oder deren vollständige Löschung verlangen — über <a href="https://linktr.ee/SirRambley" target="_blank" rel="noopener" style="color:var(--accent2)">linktr.ee/SirRambley</a> oder den Befehl <code>/feedback</code>. Löschanfragen werden unverzüglich (spätestens innerhalb von 14 Tagen) umgesetzt.</p>
+
+      <h3>5. Kontakt</h3>
+      <p>Verantwortlich für RambleyOS: SirRambley · Kontakt über <a href="https://linktr.ee/SirRambley" target="_blank" rel="noopener" style="color:var(--accent2)">linktr.ee/SirRambley</a>.</p>
+    </article>
+
+    <article class="card hidden" data-lang="en">
+      <h2>Privacy Policy</h2>
+      <p class="muted">Last updated: December 26, 2026 · Applies to the Discord application "RambleyOS" (App ID: 1586157665199980646)</p>
+
+      <h3>1. Data Minimization</h3>
+      <p><strong>RambleyOS</strong> only collects and stores the minimum technical data required to provide the features enabled on your Discord server.</p>
+
+      <h3>2. Data We Store</h3>
+      <ul>
+        <li><strong>Server Configuration:</strong> Discord Guild IDs, Channel IDs, Role IDs, language preferences (DE/EN), and feature settings (tickets, welcome/autorole, polls, giveaways, temporary lockdown/setdown states).</li>
+        <li><strong>Leveling (if enabled):</strong> User ID, Guild ID, XP count, and level. Message contents are not permanently stored for leveling.</li>
+        <li><strong>Server Backups (on explicit Admin request):</strong> Server structure metadata (roles, channels, permission overwrites).</li>
+        <li><strong>Security &amp; Moderation:</strong> Transient processing for anti-spam/honeypot protection and technical error logs.</li>
+        <li><strong>Voluntary Feedback:</strong> Submissions voluntarily sent via <code>/feedback</code> or <code>/bewertung</code>.</li>
+      </ul>
+
+      <h3>3. Data Sharing</h3>
+      <p>We never sell, rent, or share user or server data with third parties.</p>
+
+      <h3>4. Retention &amp; Deletion Requests</h3>
+      <p>Data is retained only while the bot is active on your server or as needed for the feature. You may request access to or deletion of your data at any time via <a href="https://linktr.ee/SirRambley" target="_blank" rel="noopener" style="color:var(--accent2)">linktr.ee/SirRambley</a> or <code>/feedback</code>. Valid deletion requests are fulfilled within 14 days.</p>
+
+      <h3>5. Contact</h3>
+      <p>Developer &amp; Privacy Contact: SirRambley · <a href="https://linktr.ee/SirRambley" target="_blank" rel="noopener" style="color:var(--accent2)">linktr.ee/SirRambley</a>.</p>
+    </article>
+
+    <footer>© 2026 RambleyOS · <a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+  </div>
+  <script>
+function setLang(lang) {
+  document.querySelectorAll('[data-lang]').forEach(el => {
+    el.classList.toggle('hidden', el.dataset.lang !== lang);
+  });
+  localStorage.setItem('rambleyos_lang', lang);
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const saved = localStorage.getItem('rambleyos_lang') || 'de';
+  setLang(saved);
+});
+</script>
+</body>
+</html>
